@@ -1,5 +1,3 @@
-# Installing Software Environment Modules on HPC Systems
-
 Follow these instructions and policies for installing and maintaining software environment modules on HPC systems.
 
 ## Toolchains
