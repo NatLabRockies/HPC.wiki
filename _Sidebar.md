@@ -1,1 +1,1 @@
-[This should be a link to Home](/Home)
+[This should be a link to Home](Home)
