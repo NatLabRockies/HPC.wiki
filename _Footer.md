@@ -1,1 +1,1 @@
-[This should be a link to Home](Home.md)
+[This should be a link to Home](Home)
